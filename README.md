@@ -1,6 +1,6 @@
 # Privacy Policy: Thini
 
-**Last Updated: January 1, 2027**
+**Last Updated: January 2, 2027**
 
 This Privacy Policy describes how the **Thini** mobile application (a diary for GLP-1 shots and pills, weight and symptoms), developed by **Diego de Souza Castro**, handles your information.
 
@@ -20,7 +20,8 @@ The app stores what you enter **locally on your device**, including:
 * Body measurements and photos you choose to add
 * How you felt and the symptoms you marked
 * How many doses you have at home
-* Your settings, such as units, colors, language and reminder time
+* What you ate and drank, and the protein and water goals you typed
+* Your settings, such as units, colors, language and reminder times
 
 **We do not receive, see or store any of this.** We do not sell it, share it, or use it for advertising.
 
@@ -54,7 +55,7 @@ Versions of the app that include **Google Analytics for Firebase** and **Firebas
 * App opens, device type, operating system version and app version
 * Technical error messages when the app crashes
 
-These events are designed **never** to include your medicine, dose, weight, symptoms, measurements, photos, dates or notes. When this collection is present, you can turn it off at any time in **Settings**.
+These events are designed **never** to include your medicine, dose, weight, symptoms, measurements, photos, food, water, dates or notes. When this collection is present, you can turn it off at any time in **Settings**.
 
 ### Messages you send us
 
