@@ -1,8 +1,8 @@
 # Privacy Policy: Thini
 
-**Last Updated: January 1, 2027**
+**Last Updated: January 2, 2027**
 
-This Privacy Policy describes how the **Thini** mobile application (a diary for GLP-1 shots, weight and symptoms), developed by **Diego de Souza Castro**, handles your information.
+This Privacy Policy describes how the **Thini** mobile application (a diary for GLP-1 shots and pills, weight and symptoms), developed by **Diego de Souza Castro**, handles your information.
 
 **In short:** your diary stays on your phone. There is no account, no ads, and we have no server that receives your health information.
 
@@ -14,16 +14,22 @@ Thini is a diary. It is not a medical device and does not give medical advice.
 
 The app stores what you enter **locally on your device**, including:
 
-* Your medicine, dose, interval, the date of each shot and the syringe mark you copied from your prescription
+* Your medicine, dose, interval, the date of each shot or pill and the syringe mark you copied from your prescription
 * The place on your body you chose for each shot, and your notes
-* Your weight and goal weight
+* Your weight, goal weight and the weight range you chose to keep
+* Body measurements and photos you choose to add
 * How you felt and the symptoms you marked
 * How many doses you have at home
-* Your settings, such as units, colors, language and reminder time
+* What you ate and drank, and the protein and water goals you typed
+* Your settings, such as units, colors, language and reminder times
 
 **We do not receive, see or store any of this.** We do not sell it, share it, or use it for advertising.
 
-If your device makes backups (for example, iCloud or Google backup), they may include this data under your own account. We have no access to those backups.
+If your device makes backups (for example, iCloud or Google backup), they may include this data under your own account. We have no access to those backups. On Android, your photos are left out of the automatic Google backup.
+
+### Camera and photos
+
+If you add a photo, the app uses your camera or the photo you pick. The photo is **copied into the app's private storage on your device**. It is not added to your gallery, not uploaded and not analyzed. The app only reads the photo you pick, not the rest of your library.
 
 ---
 
@@ -31,7 +37,7 @@ If your device makes backups (for example, iCloud or Google backup), they may in
 
 ### Files you choose to share
 
-You can create a **backup file** of your diary or a **PDF report** for your doctor. They are created on your device and go only where you send them. These files contain your health information and are not encrypted by the app, so keep them in a safe place.
+You can create a **backup file** of your diary or a **PDF report** for your doctor. They are created on your device and go only where you send them. The backup file also includes your photos. These files contain your health information and are not encrypted by the app, so keep them in a safe place.
 
 ### Reminders
 
@@ -49,7 +55,7 @@ Versions of the app that include **Google Analytics for Firebase** and **Firebas
 * App opens, device type, operating system version and app version
 * Technical error messages when the app crashes
 
-These events are designed **never** to include your medicine, dose, weight, symptoms, shot dates or notes. When this collection is present, you can turn it off at any time in **Settings**.
+These events are designed **never** to include your medicine, dose, weight, symptoms, measurements, photos, food, water, dates or notes. When this collection is present, you can turn it off at any time in **Settings**.
 
 ### Messages you send us
 
